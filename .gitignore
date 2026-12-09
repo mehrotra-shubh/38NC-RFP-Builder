@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Build output
+build/
+dist/
+*.spec.bak
+
+# Never commit secrets or client data
+.env
+.api_key
+*-request.json
+settings.json
+chrome-profile/
+screenshots/
